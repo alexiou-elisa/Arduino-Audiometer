@@ -17,7 +17,7 @@ Push buttons
 
 
 # Schematic
-<img width="495" height="606" alt="image" src="https://github.com/user-attachments/assets/ea9cc2e2-cc3e-4420-a792-2f2200e20c18" />
+<img width="495" height="606" alt="image" src="C:\Users\alexi\OneDrive - University of Patras\Έγγραφα\Paper_for_journal\Figures\Figure_5_Layout600.png" />
 
 # Disclaimer
 It is an educational tool NOT a clinical replacement
